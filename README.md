@@ -1,6 +1,6 @@
 # Plexo
 
-Escribe como en Word y consigue un PDF con la calidad de LaTeX. Para Windows 10 y 11.
+Word, Excel, PowerPoint, PDF y LaTeX en un solo programa. Para Windows 10 y 11.
 
 ## [Descargar Plexo](https://github.com/MontealegreJJ/plexo/raw/main/Plexo-Instalador.exe)
 
@@ -8,17 +8,26 @@ Escribe como en Word y consigue un PDF con la calidad de LaTeX. Para Windows 10 
 2. Si Windows muestra «Windows protegió su PC», pulsa **Más información** y luego **Ejecutar de todas formas**. Sale porque el instalador no lleva una firma de pago. Hazlo solo si lo descargaste de esta página.
 3. Pulsa **Instalar**. No hace falta ser administrador.
 
-El primer PDF tarda uno o dos minutos y necesita internet, porque descarga las piezas de LaTeX que usa el documento.
+El primer PDF de un documento de LaTeX tarda uno o dos minutos y necesita internet, porque descarga las piezas que usa.
 
 ## Qué hace
 
-- Edita archivos `.tex` en una página parecida a Word o en el código, uno al lado del otro.
-- Fórmulas, imágenes, tablas, gráficas, varias tipografías y plantilla IEEE.
+- **LaTeX:** edita archivos `.tex` en una página parecida a Word o en el código, uno al lado del otro.
+- **Word, Excel y PowerPoint:** abre, edita y guarda `.docx`, `.xlsx` y `.pptx`, y los pasa a PDF. Las presentaciones se animan y se muestran a pantalla completa.
+- **PDF:** escribir, corregir, resaltar, firmar, rellenar formularios y mover, unir o separar páginas.
+- Fórmulas con buscador de símbolos, gráficas, diagramas de flujo con código y citas en IEEE, APA e ICONTEC.
+- Plantillas IEEE, APA e ICONTEC, y las que tú añadas.
+- Guarda solo y recupera lo que faltaba si el equipo se apaga.
 - Tema oscuro y claro.
 - Complementos para añadir bloques, plantillas y librerías.
 - Avisa cuando hay una versión nueva.
 
 Tus documentos no salen de tu equipo. Para mirar si hay versión nueva, Plexo solo descarga el archivo `version.json` de esta página.
+
+## Lo que no hace
+
+- Abrir los formatos antiguos `.doc`, `.xls` y `.ppt`, ni ejecutar macros.
+- Igualar a Office en documentos muy complejos. Lo que no sabe editar lo conserva como estaba.
 
 ## Quitarlo
 

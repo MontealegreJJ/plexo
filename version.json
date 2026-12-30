@@ -1,9 +1,17 @@
 {
-  "version": "0.1.0",
+  "version": "0.3.0",
   "archivo": "Plexo-Instalador.exe",
-  "sha256": "5efc3feb2f7edd9cf1a68b06962c45e26fcd4833e1c87f4d702063f6a60ef556",
-  "tamano": 56734886,
+  "sha256": "11e1cc66b9436ae1ca912d00f120f01671b2bd74a3599d077800dcc206f64d54",
+  "tamano": 57676870,
   "novedades": [
-    "Primera versión: editor de LaTeX con página, código y PDF"
+    "Abre, edita y guarda Word, Excel, PowerPoint y PDF, y los pasa a PDF",
+    "Presentaciones con animaciones, transiciones y pantalla completa",
+    "PDF: escribir, corregir, resaltar, firmar, rellenar formularios y mover o unir páginas",
+    "Diagramas de flujo y máquinas de estados con código, o tocando las cajas",
+    "Más gráficas: Bode, respuesta en el tiempo, histogramas, polares, tendencias y barras de error",
+    "Buscador de símbolos y plantillas de fórmulas para ingeniería",
+    "Citas y bibliografía en IEEE, APA e ICONTEC",
+    "Guarda solo, recupera lo que faltaba tras un cierre brusco y tiene historial de versiones",
+    "Plantillas APA (7.ª edición) e ICONTEC (NTC 1486), y las tuyas desde un .tex o un .zip"
   ]
 }
