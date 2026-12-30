@@ -1,9 +1,11 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "archivo": "Plexo-Instalador.exe",
-  "sha256": "11e1cc66b9436ae1ca912d00f120f01671b2bd74a3599d077800dcc206f64d54",
-  "tamano": 57676870,
+  "sha256": "5486d3fb9442a78cf544ca739f20c542bbaf3677ad22c207b4b8b95872ecbc72",
+  "tamano": 57963469,
   "novedades": [
+    "Ayudante con IA en LaTeX, Word, Excel y PowerPoint: propone y tú decides. Cada quien conecta su cuenta (Gemini tiene opción gratuita)",
+    "Cada tipo de archivo tiene su icono: Word azul, Excel verde, PowerPoint naranja, PDF rojo y LaTeX morado",
     "Abre, edita y guarda Word, Excel, PowerPoint y PDF, y los pasa a PDF",
     "Presentaciones con animaciones, transiciones y pantalla completa",
     "PDF: escribir, corregir, resaltar, firmar, rellenar formularios y mover o unir páginas",

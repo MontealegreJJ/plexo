@@ -15,6 +15,7 @@ El primer PDF de un documento de LaTeX tarda uno o dos minutos y necesita intern
 - **LaTeX:** edita archivos `.tex` en una página parecida a Word o en el código, uno al lado del otro.
 - **Word, Excel y PowerPoint:** abre, edita y guarda `.docx`, `.xlsx` y `.pptx`, y los pasa a PDF. Las presentaciones se animan y se muestran a pantalla completa.
 - **PDF:** escribir, corregir, resaltar, firmar, rellenar formularios y mover, unir o separar páginas.
+- **Ayudante con IA:** corrige, ordena y resume, y propone tablas, fórmulas, diagramas o diapositivas. Tú decides si lo pones. Cada persona conecta su propia cuenta de Gemini (tiene opción gratuita), Claude, ChatGPT u otra. Es opcional.
 - Fórmulas con buscador de símbolos, gráficas, diagramas de flujo con código y citas en IEEE, APA e ICONTEC.
 - Plantillas IEEE, APA e ICONTEC, y las que tú añadas.
 - Guarda solo y recupera lo que faltaba si el equipo se apaga.
@@ -22,7 +23,11 @@ El primer PDF de un documento de LaTeX tarda uno o dos minutos y necesita intern
 - Complementos para añadir bloques, plantillas y librerías.
 - Avisa cuando hay una versión nueva.
 
-Tus documentos no salen de tu equipo. Para mirar si hay versión nueva, Plexo solo descarga el archivo `version.json` de esta página.
+## Tus documentos y tu clave
+
+- Tus documentos se quedan en tu equipo. Para mirar si hay versión nueva, Plexo solo descarga el archivo `version.json` de esta página.
+- Si conectas una IA y le pides algo, Plexo envía a ese servicio tu petición y la parte del documento que elijas; antes puedes verla. Lo que haga con ella depende de sus condiciones: la opción gratuita de Gemini puede usarla para mejorar sus productos. No envíes datos personales ni documentos de otros sin permiso.
+- Tu clave se guarda cifrada con tu cuenta de Windows y solo se envía al servicio que elegiste.
 
 ## Lo que no hace
 
