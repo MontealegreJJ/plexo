@@ -1,0 +1,9 @@
+{
+  "version": "0.1.0",
+  "archivo": "Plexo-Instalador.exe",
+  "sha256": "5efc3feb2f7edd9cf1a68b06962c45e26fcd4833e1c87f4d702063f6a60ef556",
+  "tamano": 56734886,
+  "novedades": [
+    "Primera versión: editor de LaTeX con página, código y PDF"
+  ]
+}
