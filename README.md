@@ -1,14 +1,24 @@
 # Plexo
 
-Word, Excel, PowerPoint, PDF y LaTeX en un solo programa. Para Windows 10 y 11.
+Word, Excel, PowerPoint, PDF y LaTeX en un solo programa. Para Windows 10 y 11, y para teléfonos y tabletas con Android 10 o más nuevo.
 
-## [Descargar Plexo](https://github.com/MontealegreJJ/plexo/raw/main/Plexo-Instalador.exe)
+## [Descargar para Windows](https://github.com/MontealegreJJ/plexo/raw/main/Plexo-Instalador.exe)
 
 1. Descarga `Plexo-Instalador.exe` y ábrelo.
 2. Si Windows muestra «Windows protegió su PC», pulsa **Más información** y luego **Ejecutar de todas formas**. Sale porque el instalador no lleva una firma de pago. Hazlo solo si lo descargaste de esta página.
 3. Pulsa **Instalar**. No hace falta ser administrador.
 
-El primer PDF de un documento de LaTeX tarda uno o dos minutos y necesita internet, porque descarga las piezas que usa.
+## [Descargar para Android](https://github.com/MontealegreJJ/plexo/raw/main/Plexo-Android.apk)
+
+1. Abre este enlace en el teléfono y descarga `Plexo-Android.apk`.
+2. Ábrelo. Android te pedirá permiso para instalar apps desde el navegador: actívalo y vuelve. Sale porque Plexo no está en Google Play. Hazlo solo si lo descargaste de esta página.
+3. Pulsa **Instalar**. Después puedes quitarle ese permiso al navegador.
+
+Los documentos se abren desde Plexo o desde otra app, con **Abrir con** o **Compartir**. Se guardan en su sitio.
+
+## El primer PDF de LaTeX
+
+Tarda uno o dos minutos y necesita internet, porque descarga las piezas que usa: unos 40 MB. Con datos móviles, la app pregunta antes.
 
 ## Qué hace
 
@@ -26,9 +36,9 @@ El primer PDF de un documento de LaTeX tarda uno o dos minutos y necesita intern
 
 ## Tus documentos y tu clave
 
-- Tus documentos se quedan en tu equipo, salvo los que compartas. Para mirar si hay versión nueva, Plexo solo descarga el archivo `version.json` de esta página.
+- Tus documentos se quedan en tu equipo, salvo los que compartas. Para mirar si hay versión nueva, Plexo solo descarga un archivo de esta página (`version.json` o, en Android, `version-android.json`).
 - Si conectas una IA y le pides algo, Plexo envía a ese servicio tu petición y la parte del documento que elijas; antes puedes verla. Lo que haga con ella depende de sus condiciones: la opción gratuita de Gemini puede usarla para mejorar sus productos. No envíes datos personales ni documentos de otros sin permiso.
-- Tu clave se guarda cifrada con tu cuenta de Windows y solo se envía al servicio que elegiste.
+- Tu clave se guarda cifrada con tu cuenta de Windows o, en Android, con el almacén de claves del teléfono, y solo se envía al servicio que elegiste.
 - Un documento compartido se guarda cifrado en la Supabase de quien lo comparte (tiene plan gratuito); los invitados no necesitan cuenta. La invitación lleva la llave: mándala por un chat privado.
 
 ## Lo que no hace
@@ -38,6 +48,8 @@ El primer PDF de un documento de LaTeX tarda uno o dos minutos y necesita intern
 
 ## Quitarlo
 
-Configuración de Windows → Aplicaciones → Plexo → Desinstalar.
+En Windows: Configuración → Aplicaciones → Plexo → Desinstalar.
+
+En Android: mantén pulsado el icono → Desinstalar. Guarda antes lo que tengas sin guardar: se borra con la app.
 
 Plexo usa componentes de código abierto: mira [LICENCIAS.md](LICENCIAS.md).

@@ -1,9 +1,14 @@
 {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "archivo": "Plexo-Instalador.exe",
-  "sha256": "1e6861fccafa7776f9f7141d1f4cbc769e19cf086298e24e85e14f13bb0758e9",
-  "tamano": 58216011,
+  "sha256": "4645f194899f6f862e3d506163f77c0ae91fe1940b90e842096ad26eef652c4c",
+  "tamano": 58240016,
   "novedades": [
+    "Plexo llega a los teléfonos y tabletas Android, con los mismos editores",
+    "Un teléfono y un PC pueden escribir a la vez en el mismo documento",
+    "Al volver de otra ventana, el trabajo en grupo se pone al día enseguida",
+    "Word dice la letra y el tamaño del documento aunque no hayas puesto el cursor",
+    "En pantallas táctiles, Excel, PowerPoint, Word y PDF se mueven y se acercan con los dedos",
     "Trabajo en grupo en LaTeX, Word, Excel y PowerPoint: varias personas en el mismo documento a la vez, y quien lo crea decide quién entra, quién edita y quién solo mira",
     "Más seguro con documentos de otras personas: al crear el PDF, LaTeX ya no puede escribir archivos fuera de su carpeta",
     "En LaTeX ya no se pierde el espacio si te detienes justo después de escribirlo",
