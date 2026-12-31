@@ -24,7 +24,8 @@ Tarda uno o dos minutos y necesita internet, porque descarga las piezas que usa:
 
 - **LaTeX:** edita archivos `.tex` en una página parecida a Word o en el código, uno al lado del otro.
 - **Word, Excel y PowerPoint:** abre, edita y guarda `.docx`, `.xlsx` y `.pptx`, y los pasa a PDF. También abre los antiguos `.doc`, `.xls` y `.ppt`, y tablas `.csv`: se guardan en el formato actual y el original no se toca. Las presentaciones se animan y se muestran a pantalla completa; con dos pantallas, en la tuya ves las notas y lo que sigue.
-- **PDF:** escribir, corregir, resaltar, firmar, rellenar formularios y mover, unir o separar páginas.
+- **PDF:** escribir, corregir, resaltar, firmar, rellenar formularios y mover, unir o separar páginas. También comprimir, numerar, recortar, poner marca de agua o contraseña y censurar datos.
+- **Convertir:** Word, Excel, PowerPoint, imágenes y páginas de internet a PDF, y PDF a Word, Excel, PowerPoint o JPG. Todo se hace en tu equipo, sin subir tus archivos a ningún sitio.
 - **Ayudante con IA:** corrige, ordena y resume, y propone tablas, fórmulas, diagramas o diapositivas. En los PDF, resume y responde diciendo la página. Tú decides si lo pones. Cada persona conecta su propia cuenta de Gemini (tiene opción gratuita), Claude, ChatGPT u otra. Es opcional.
 - **Trabajo en grupo:** varias personas a la vez en el mismo documento de LaTeX, Word, Excel o PowerPoint. Quien lo comparte decide quién entra y si puede editar o solo ver. Todos necesitan la misma versión de Plexo.
 - Fórmulas con buscador de símbolos, gráficas, diagramas de flujo con código y citas en IEEE, APA e ICONTEC.
@@ -44,7 +45,9 @@ Tarda uno o dos minutos y necesita internet, porque descarga las piezas que usa:
 ## Lo que no hace
 
 - Ejecutar macros ni guardar en los formatos antiguos `.doc`, `.xls` y `.ppt`.
-- Leer PDF escaneados con el Ayudante: son fotos, sin texto.
+- Reconocer el texto de un PDF escaneado: es una foto. Al pasarlo a Word sale como imagen.
+- Pasar un PDF a Word, Excel o PowerPoint idéntico al original: se parece mucho, pero conviene revisarlo.
+- Quitar la contraseña de un PDF sin saberla.
 - Igualar a Office en documentos muy complejos. Lo que no sabe editar lo conserva como estaba.
 
 ## Quitarlo

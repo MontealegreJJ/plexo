@@ -1,9 +1,14 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "archivo": "Plexo-Instalador.exe",
-  "sha256": "c490cee1943c630181a77884332884164d8518ab3c88d9d2da49efa7b60516a5",
-  "tamano": 58567328,
+  "sha256": "921f6fa792371fd3a056e7bcf8e76dbe4c027418cfe47d013ebea4a92e2c2b3e",
+  "tamano": 58733609,
   "novedades": [
+    "Herramientas de PDF en el inicio: unir, dividir, comprimir, rotar, recortar, numerar, marca de agua y PDF a JPG, con varios archivos a la vez",
+    "PDF a Word, Excel y PowerPoint, con el texto, las tablas y las imágenes para cambiarlos",
+    "Protege un PDF con contraseña, quítasela si la sabes y censura datos: lo tapado se borra de verdad",
+    "Guarda una página de internet en PDF",
+    "Corregido: añadir páginas a un PDF nuevo en blanco podía dar error, y las palabras partidas con guion al final del renglón se leían mal",
     "Vista de orador: al presentar con dos pantallas, tú ves tus notas y la diapositiva que sigue, y el público solo la presentación",
     "El Ayudante también lee PDF: los resume, responde preguntas y dice en qué página está cada cosa",
     "Los .xls antiguos llegan con sus imágenes, gráficos y cuadros de texto, y los .ppt con sus animaciones y transiciones",
