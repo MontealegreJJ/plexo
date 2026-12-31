@@ -16,6 +16,7 @@ El primer PDF de un documento de LaTeX tarda uno o dos minutos y necesita intern
 - **Word, Excel y PowerPoint:** abre, edita y guarda `.docx`, `.xlsx` y `.pptx`, y los pasa a PDF. Las presentaciones se animan y se muestran a pantalla completa.
 - **PDF:** escribir, corregir, resaltar, firmar, rellenar formularios y mover, unir o separar páginas.
 - **Ayudante con IA:** corrige, ordena y resume, y propone tablas, fórmulas, diagramas o diapositivas. Tú decides si lo pones. Cada persona conecta su propia cuenta de Gemini (tiene opción gratuita), Claude, ChatGPT u otra. Es opcional.
+- **Trabajo en grupo:** varias personas a la vez en el mismo documento de LaTeX, Word, Excel o PowerPoint. Quien lo comparte decide quién entra y si puede editar o solo ver. Todos necesitan la misma versión de Plexo.
 - Fórmulas con buscador de símbolos, gráficas, diagramas de flujo con código y citas en IEEE, APA e ICONTEC.
 - Plantillas IEEE, APA e ICONTEC, y las que tú añadas.
 - Guarda solo y recupera lo que faltaba si el equipo se apaga.
@@ -25,9 +26,10 @@ El primer PDF de un documento de LaTeX tarda uno o dos minutos y necesita intern
 
 ## Tus documentos y tu clave
 
-- Tus documentos se quedan en tu equipo. Para mirar si hay versión nueva, Plexo solo descarga el archivo `version.json` de esta página.
+- Tus documentos se quedan en tu equipo, salvo los que compartas. Para mirar si hay versión nueva, Plexo solo descarga el archivo `version.json` de esta página.
 - Si conectas una IA y le pides algo, Plexo envía a ese servicio tu petición y la parte del documento que elijas; antes puedes verla. Lo que haga con ella depende de sus condiciones: la opción gratuita de Gemini puede usarla para mejorar sus productos. No envíes datos personales ni documentos de otros sin permiso.
 - Tu clave se guarda cifrada con tu cuenta de Windows y solo se envía al servicio que elegiste.
+- Un documento compartido se guarda cifrado en la Supabase de quien lo comparte (tiene plan gratuito); los invitados no necesitan cuenta. La invitación lleva la llave: mándala por un chat privado.
 
 ## Lo que no hace
 

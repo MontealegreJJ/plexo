@@ -1,9 +1,15 @@
 {
-  "version": "0.4.0",
+  "version": "0.6.0",
   "archivo": "Plexo-Instalador.exe",
-  "sha256": "5486d3fb9442a78cf544ca739f20c542bbaf3677ad22c207b4b8b95872ecbc72",
-  "tamano": 57963469,
+  "sha256": "1e6861fccafa7776f9f7141d1f4cbc769e19cf086298e24e85e14f13bb0758e9",
+  "tamano": 58216011,
   "novedades": [
+    "Trabajo en grupo en LaTeX, Word, Excel y PowerPoint: varias personas en el mismo documento a la vez, y quien lo crea decide quién entra, quién edita y quién solo mira",
+    "Más seguro con documentos de otras personas: al crear el PDF, LaTeX ya no puede escribir archivos fuera de su carpeta",
+    "En LaTeX ya no se pierde el espacio si te detienes justo después de escribirlo",
+    "En Word ya no se pierde lo escrito en una celda si pasas a otra justo mientras se guarda",
+    "En Excel, si copias unas celdas y luego metes o quitas filas, se pega lo que copiaste",
+    "En presentaciones, escribir y pasar enseguida a otra diapositiva ya no te devuelve a la anterior",
     "Ayudante con IA en LaTeX, Word, Excel y PowerPoint: propone y tú decides. Cada quien conecta su cuenta (Gemini tiene opción gratuita)",
     "Cada tipo de archivo tiene su icono: Word azul, Excel verde, PowerPoint naranja, PDF rojo y LaTeX morado",
     "Abre, edita y guarda Word, Excel, PowerPoint y PDF, y los pasa a PDF",
