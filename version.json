@@ -1,9 +1,15 @@
 {
-  "version": "0.7.1",
+  "version": "0.8.0",
   "archivo": "Plexo-Instalador.exe",
-  "sha256": "4e756b1a5efe167df9d0179a5d5622d592074488b45cd64abf53645b59c51c3b",
-  "tamano": 58521813,
+  "sha256": "c490cee1943c630181a77884332884164d8518ab3c88d9d2da49efa7b60516a5",
+  "tamano": 58567328,
   "novedades": [
+    "Vista de orador: al presentar con dos pantallas, tú ves tus notas y la diapositiva que sigue, y el público solo la presentación",
+    "El Ayudante también lee PDF: los resume, responde preguntas y dice en qué página está cada cosa",
+    "Los .xls antiguos llegan con sus imágenes, gráficos y cuadros de texto, y los .ppt con sus animaciones y transiciones",
+    "Corregido: al abrir un .xls antiguo con gráficos podían salir números cambiados. Si abriste alguno con la 0.7.1, vuelve a abrir el original",
+    "Corregido: al crear el PDF de un Word con tablas dentro de otras, las columnas conservan su ancho",
+    "Corregido: un Excel con una hoja vacía podía no abrir o perder los márgenes de esa hoja",
     "En tabletas en modo PC, o al pasar a otra pantalla, Plexo vuelve a llenar la ventana y no pierde lo que estabas escribiendo",
     "Abre archivos .csv como una hoja de cálculo, sin estropear números de cuenta, ceros a la izquierda ni decimales",
     "Abre los .doc, .xls y .ppt antiguos como un documento nuevo; el original no se toca",

@@ -23,9 +23,9 @@ Tarda uno o dos minutos y necesita internet, porque descarga las piezas que usa:
 ## Qué hace
 
 - **LaTeX:** edita archivos `.tex` en una página parecida a Word o en el código, uno al lado del otro.
-- **Word, Excel y PowerPoint:** abre, edita y guarda `.docx`, `.xlsx` y `.pptx`, y los pasa a PDF. También abre los antiguos `.doc`, `.xls` y `.ppt`, y tablas `.csv`: se guardan en el formato actual y el original no se toca. Las presentaciones se animan y se muestran a pantalla completa.
+- **Word, Excel y PowerPoint:** abre, edita y guarda `.docx`, `.xlsx` y `.pptx`, y los pasa a PDF. También abre los antiguos `.doc`, `.xls` y `.ppt`, y tablas `.csv`: se guardan en el formato actual y el original no se toca. Las presentaciones se animan y se muestran a pantalla completa; con dos pantallas, en la tuya ves las notas y lo que sigue.
 - **PDF:** escribir, corregir, resaltar, firmar, rellenar formularios y mover, unir o separar páginas.
-- **Ayudante con IA:** corrige, ordena y resume, y propone tablas, fórmulas, diagramas o diapositivas. Tú decides si lo pones. Cada persona conecta su propia cuenta de Gemini (tiene opción gratuita), Claude, ChatGPT u otra. Es opcional.
+- **Ayudante con IA:** corrige, ordena y resume, y propone tablas, fórmulas, diagramas o diapositivas. En los PDF, resume y responde diciendo la página. Tú decides si lo pones. Cada persona conecta su propia cuenta de Gemini (tiene opción gratuita), Claude, ChatGPT u otra. Es opcional.
 - **Trabajo en grupo:** varias personas a la vez en el mismo documento de LaTeX, Word, Excel o PowerPoint. Quien lo comparte decide quién entra y si puede editar o solo ver. Todos necesitan la misma versión de Plexo.
 - Fórmulas con buscador de símbolos, gráficas, diagramas de flujo con código y citas en IEEE, APA e ICONTEC.
 - Plantillas IEEE, APA e ICONTEC, y las que tú añadas.
@@ -43,7 +43,8 @@ Tarda uno o dos minutos y necesita internet, porque descarga las piezas que usa:
 
 ## Lo que no hace
 
-- Abrir los formatos antiguos `.doc`, `.xls` y `.ppt`, ni ejecutar macros.
+- Ejecutar macros ni guardar en los formatos antiguos `.doc`, `.xls` y `.ppt`.
+- Leer PDF escaneados con el Ayudante: son fotos, sin texto.
 - Igualar a Office en documentos muy complejos. Lo que no sabe editar lo conserva como estaba.
 
 ## Quitarlo
