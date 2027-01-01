@@ -12,6 +12,8 @@ está en la carpeta `licencias` del programa instalado (en Android, dentro del a
 | pypdfium2 5.16.1 y PDFium | Ver el PDF | Apache 2.0 o BSD | https://github.com/pypdfium2-team/pypdfium2 |
 | Pillow 13.0.0 (11.0.0 en Android) | Imágenes | MIT-CMU | https://python-pillow.github.io |
 | Python 3.14 (3.13 en Android) | Lenguaje | PSF | https://www.python.org |
+| Tesseract para Android 4.9.0, con Tesseract y el español de tessdata_fast | Reconocer texto en Android | Apache 2.0 | https://github.com/adaptech-cz/Tesseract4Android |
+| Leptonica, libjpeg y libpng | Las usa Tesseract | BSD de 2 cláusulas, IJG y libpng | https://github.com/DanBloomberg/leptonica |
 | Chaquopy 17.2.0 | Python dentro de la app de Android | MIT | https://chaquo.com/chaquopy/ |
 
 Los paquetes y tipografías de LaTeX se descargan de la distribución TeX Live cuando un documento los necesita.
