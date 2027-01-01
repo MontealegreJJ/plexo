@@ -24,7 +24,8 @@ Tarda uno o dos minutos y necesita internet, porque descarga las piezas que usa:
 
 - **LaTeX:** edita archivos `.tex` en una página parecida a Word o en el código, uno al lado del otro.
 - **Word, Excel y PowerPoint:** abre, edita y guarda `.docx`, `.xlsx` y `.pptx`, y los pasa a PDF. También abre los antiguos `.doc`, `.xls` y `.ppt`, y tablas `.csv`: se guardan en el formato actual y el original no se toca. Las presentaciones se animan y se muestran a pantalla completa; con dos pantallas, en la tuya ves las notas y lo que sigue.
-- **PDF:** escribir, corregir, resaltar, firmar, rellenar formularios y mover, unir o separar páginas. También comprimir, numerar, recortar, poner marca de agua o contraseña y censurar datos.
+- **PDF:** escribir, corregir, resaltar, firmar, rellenar formularios y mover, unir o separar páginas. También comprimir, numerar, recortar, poner marca de agua o contraseña, censurar datos, comparar dos versiones y reparar archivos dañados.
+- **Escanear:** con la cámara del teléfono o con fotos que ya tengas. Endereza la hoja, quita las sombras y hace un PDF. En Windows también reconoce el texto, sin internet, para buscarlo, copiarlo o pasarlo a Word.
 - **Convertir:** Word, Excel, PowerPoint, imágenes y páginas de internet a PDF, y PDF a Word, Excel, PowerPoint o JPG. Todo se hace en tu equipo, sin subir tus archivos a ningún sitio.
 - **Ayudante con IA:** corrige, ordena y resume, y propone tablas, fórmulas, diagramas o diapositivas. En los PDF, resume y responde diciendo la página. Tú decides si lo pones. Cada persona conecta su propia cuenta de Gemini (tiene opción gratuita), Claude, ChatGPT u otra. Es opcional.
 - **Trabajo en grupo:** varias personas a la vez en el mismo documento de LaTeX, Word, Excel o PowerPoint. Quien lo comparte decide quién entra y si puede editar o solo ver. Todos necesitan la misma versión de Plexo.
@@ -45,7 +46,8 @@ Tarda uno o dos minutos y necesita internet, porque descarga las piezas que usa:
 ## Lo que no hace
 
 - Ejecutar macros ni guardar en los formatos antiguos `.doc`, `.xls` y `.ppt`.
-- Reconocer el texto de un PDF escaneado: es una foto. Al pasarlo a Word sale como imagen.
+- Reconocer el texto de un PDF escaneado en Android; en Windows sí. Lee bien la letra impresa, pero puede fallar en fórmulas y letra a mano: conviene revisarlo.
+- Rescatar de un PDF dañado las páginas que ya no están en el archivo.
 - Pasar un PDF a Word, Excel o PowerPoint idéntico al original: se parece mucho, pero conviene revisarlo.
 - Quitar la contraseña de un PDF sin saberla.
 - Igualar a Office en documentos muy complejos. Lo que no sabe editar lo conserva como estaba.

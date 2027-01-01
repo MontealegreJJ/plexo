@@ -1,9 +1,15 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "archivo": "Plexo-Instalador.exe",
-  "sha256": "921f6fa792371fd3a056e7bcf8e76dbe4c027418cfe47d013ebea4a92e2c2b3e",
-  "tamano": 58733609,
+  "sha256": "da6eca9253d269c2f98be66d95cf8502a2146e0e20fbcc3b8b59af0cffd1cfcc",
+  "tamano": 58862198,
   "novedades": [
+    "Escanea con la cámara o con fotos: Plexo encuentra la hoja, la endereza, quita las sombras y hace un PDF",
+    "Reconoce el texto de un PDF escaneado para buscarlo, copiarlo o pasarlo a Word, Excel y PowerPoint (en Windows, sin internet)",
+    "Compara dos versiones de un PDF y marca lo que se quitó y lo que se añadió",
+    "Repara un PDF dañado o a medio descargar y rescata las páginas que se puedan leer",
+    "Convertir a Word un PDF con apuntes escritos a mano en tableta tarda mucho menos",
+    "Corregido: al pasar un PDF a Word se perdían algunas letras de las fórmulas",
     "Herramientas de PDF en el inicio: unir, dividir, comprimir, rotar, recortar, numerar, marca de agua y PDF a JPG, con varios archivos a la vez",
     "PDF a Word, Excel y PowerPoint, con el texto, las tablas y las imágenes para cambiarlos",
     "Protege un PDF con contraseña, quítasela si la sabes y censura datos: lo tapado se borra de verdad",
